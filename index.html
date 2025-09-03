@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess The Random Number!</title>
+    <link href="./style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header>
+      <button class="tryButton">Try Again</button>
+      <div class="between">Between (1 and 20)</div>
+    </header>
+    <h1>Guess My Number</h1>
+    <div class="line"></div>
+    <div class="boxWrapper">
+      <div class="box">?</div>
+    </div>
+    <section class="downSection">
+      <div class="leftDiv">
+        <input type="number" max="20" min="1">
+        <button class="check">Check</button>
+      </div>
+      <div class="rightDiv">
+        <label class="text">Start Guessing</label>
+        <span class="text" id="scoreElement">💯 Score: 20</span>
+        <span class="text" id="HighscoreElement">🥇 Highscore: 0</span>
+      </div>
+    </section>
+    <script src="./script.js"></script>
+  </body>
+</html>
